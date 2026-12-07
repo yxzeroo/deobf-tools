@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+
+# Java / Gradle intermediates (prebuilt release JARs live in bin/)
+zkm/classes/
+verify/classes/
+deobf-vineflower/.gradle/
+deobf-vineflower/.kotlin/
+deobf-vineflower/build/
+deobf-vineflower/buildSrc/.gradle/
+deobf-vineflower/buildSrc/build/
+deobf-vineflower/testData/classes/
+
+# Test scratch outputs & local binaries (keep sample_*.c and *.vmp in git; regenerate packed PEs locally)
+packer/tests/unpacked/
+packer/tests/bin/*.exe
+packer/tests/bin/*.dll
+packer/tests/bin/*.map
+deobf-vineflower/deobf-vineflower.jar
+*.obj
+*.exp
+*.lib
+*.pdb
+*.i64
+*.idb
+*.log
+*.tmp

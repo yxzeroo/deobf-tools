@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Document Version="2">
+    <Protection InputFileName="sample_exe.exe" OutputFileName="exe_pack_imp_mp.exe" Options="4864">
+        <Procedures></Procedures>
+    </Protection>
+</Document>

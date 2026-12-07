@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Document Version="2">
+    <Protection InputFileName="sample_dll.dll" OutputFileName="dll_pack_only.dll" Options="256">
+        <Procedures></Procedures>
+    </Protection>
+</Document>

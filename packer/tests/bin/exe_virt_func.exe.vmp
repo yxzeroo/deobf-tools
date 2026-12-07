@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Document Version="2">
+    <Protection InputFileName="sample_exe_map.exe" OutputFileName="exe_virt_func.exe" Options="768">
+        <Procedures><Procedure MapAddress="compute_checksum" Options="0" CompilationType="2" /></Procedures>
+    </Protection>
+</Document>
